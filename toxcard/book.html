@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>TOXCARD book owners: free Full Access | HAKOYA LLC</title>
+<meta name="description" content="Own the TOXCARD book? Request a one-time code that unlocks TOXCARD Full Access in the app at no cost.">
+<meta name="theme-color" content="#1B2B3A">
+<style>
+:root{--paper:#FBFBFA;--ink:#16202A;--soft:#5B6672;--rule:#DCE1E5;--slate:#1B2B3A;--teal:#0F5F5F;--red:#9B2C2C;
+--serif:Georgia,"Times New Roman",serif;--sans:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.6}
+a{color:inherit;text-underline-offset:3px}
+a:focus-visible,input:focus-visible,select:focus-visible,button:focus-visible{outline:3px solid #9CC2E5;outline-offset:2px}
+.wrap{max-width:980px;margin:0 auto;padding:0 24px}
+header{background:var(--slate);color:#fff;padding:calc(20px + env(safe-area-inset-top,0)) 0 20px}
+header .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+header .name{font-weight:600;font-size:14px;letter-spacing:.08em;text-decoration:none}
+header nav a{font-size:14px;text-decoration:none;opacity:.85;margin-left:18px;padding:8px 2px;display:inline-block}
+header nav a:hover{opacity:1;text-decoration:underline}
+main{padding:56px 0 72px}
+h1{margin:0;font-family:var(--serif);font-weight:500;font-size:clamp(32px,5vw,48px);line-height:1.1}
+h2{margin:44px 0 10px;font-family:var(--serif);font-weight:500;font-size:26px}
+p,li{max-width:66ch}
+.sub{margin:12px 0 0;color:var(--soft);font-size:18px;max-width:60ch}
+ol{padding-left:22px}li{margin:8px 0}
+form{margin-top:18px;max-width:560px;display:grid;gap:16px}
+label{display:block;font-weight:600;font-size:15px;margin-bottom:6px}
+.hint{display:block;font-weight:400;color:var(--soft);font-size:14px;margin-top:2px}
+input,select{width:100%;font:inherit;font-size:16px;padding:11px 12px;border:1px solid #B9C2CA;border-radius:6px;background:#fff;color:var(--ink)}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media(max-width:560px){.row{grid-template-columns:1fr}}
+button{font:inherit;font-weight:600;font-size:16px;padding:13px 18px;border:0;border-radius:6px;background:var(--teal);color:#fff;cursor:pointer;justify-self:start}
+button:hover{background:#0B4A4A}
+.err{color:var(--red);font-size:14px;min-height:1.2em;margin:0}
+.done{display:none;margin-top:18px;padding:16px 18px;border-left:3px solid var(--teal);background:#EEF2F4;max-width:560px}
+.done.show{display:block}
+.done code{font-size:14px;word-break:break-all}
+.note{margin:28px 0 0;padding:16px 18px;border-left:3px solid var(--teal);background:#EEF2F4;font-size:16px}
+.meta{color:var(--soft);font-size:14px}
+footer{background:#132230;color:#A9B7C4;font-size:14px;padding:22px 0 calc(22px + env(safe-area-inset-bottom,0))}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer a{color:#A9B7C4}
+</style>
+</head>
+<body>
+<header><div class="wrap"><a class="name" href="/">HAKOYA LLC</a><nav aria-label="Site"><a href="/">Home</a><a href="/programs">Programs</a><a href="/toxcard">TOXCARD</a><a href="/support">Support</a></nav></div></header>
+<main><div class="wrap">
+<h1>Own the TOXCARD book? The app's Full Access is on us.</h1>
+<p class="sub">The TOXCARD app is a free download with a 7-day trial. If you bought the TOXCARD book (paperback or Kindle), we will send you a one-time code that unlocks Full Access for good, at no cost.</p>
+
+<h2>How it works</h2>
+<ol>
+  <li>Fill in the short form below. It opens an email to us with your details already written in.</li>
+  <li>Attach a photo of your book (or a screenshot of your Kindle library) and send the email.</li>
+  <li>We reply with one code, made for one person and good for one use. It is usually sent within two business days.</li>
+  <li>Redeem it in the app or in your phone's app store. Steps are below.</li>
+</ol>
+
+<h2>Request your code</h2>
+<form id="req" novalidate>
+  <div class="row">
+    <div><label for="name">Your name</label><input id="name" name="name" autocomplete="name" required></div>
+    <div><label for="email">Email for the code</label><input id="email" name="email" type="email" autocomplete="email" required></div>
+  </div>
+  <div class="row">
+    <div><label for="format">Book format</label>
+      <select id="format" name="format" required>
+        <option value="">Choose</option>
+        <option>Paperback</option>
+        <option>Kindle eBook</option>
+      </select></div>
+    <div><label for="device">Your phone</label>
+      <select id="device" name="device" required>
+        <option value="">Choose</option>
+        <option>iPhone or iPad (App Store)</option>
+        <option>Android (Google Play)</option>
+      </select></div>
+  </div>
+  <div><label for="order">Amazon order number <span class="hint">Found in Your Orders, e.g. 112-1234567-1234567</span></label>
+    <input id="order" name="order" inputmode="numeric" autocomplete="off" required></div>
+  <p class="err" id="err" role="alert"></p>
+  <button type="submit">Open the email</button>
+</form>
+
+<div class="done" id="done" role="status">
+  <p style="margin-top:0"><strong>Your email app should be open now.</strong> Attach a photo of your book, then press send.</p>
+  <p style="margin-bottom:0">If nothing opened, email <a href="mailto:info@hakoyallc.com">info@hakoyallc.com</a> with the subject <code>TOXCARD book code</code> and include your name, book format, phone type, and Amazon order number.</p>
+</div>
+
+<h2>Redeeming your code</h2>
+<p><strong>iPhone or iPad.</strong> Install TOXCARD from the <a href="https://apps.apple.com/app/id6819729942">App Store</a>. Open the app and use the redeem-code option on the Full Access screen. You can also open the App Store, tap your account picture, and choose <em>Redeem Gift Card or Code</em>.</p>
+<p><strong>Android.</strong> Install TOXCARD from <a href="https://play.google.com/store/apps/details?id=com.hakoya.toxcard">Google Play</a>. Open Google Play, tap your profile icon, choose <em>Payments &amp; subscriptions</em>, then <em>Redeem code</em>.</p>
+
+<p class="note">One code per book purchase. Codes are personal and work once; please do not share them. Codes have an expiry date, which we tell you when we send yours. If a code does not work, reply to our email and we will send a new one.</p>
+<p class="meta"><a href="/toxcard">About TOXCARD</a> · <a href="/toxcard/privacy">Privacy policy</a>. We use the details you send only to check your purchase and send your code.</p>
+</div></main>
+<footer><div class="wrap"><span>© 2026 HAKOYA LLC. All rights reserved.</span><span>Auravyx Systems is a DBA of HAKOYA LLC. · <a href="/support">Support</a> · <a href="/toxcard/privacy">Privacy policy</a></span></div></footer>
+<script>
+(function(){
+  var f=document.getElementById('req'),err=document.getElementById('err'),done=document.getElementById('done');
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    var v=function(id){return document.getElementById(id).value.trim();};
+    var name=v('name'),email=v('email'),format=v('format'),device=v('device'),order=v('order');
+    if(!name||!email||!format||!device||!order){err.textContent='Please fill in every field.';return;}
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){err.textContent='Please check your email address.';return;}
+    err.textContent='';
+    var body=['TOXCARD book code request','','Name: '+name,'Email for the code: '+email,'Book format: '+format,'Phone: '+device,'Amazon order number: '+order,'','(Please attach a photo of the book or a screenshot of your Kindle library.)'].join('\n');
+    window.location.href='mailto:info@hakoyallc.com?subject='+encodeURIComponent('TOXCARD book code - '+device.split(' (')[0])+'&body='+encodeURIComponent(body);
+    done.classList.add('show');
+  });
+})();
+</script>
+</body>
+</html>
