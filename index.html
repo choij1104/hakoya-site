@@ -88,6 +88,14 @@ a:focus-visible{outline:3px solid #9CC2E5;outline-offset:3px;border-radius:2px}
 .brand h2{margin:0;font-family:var(--sans);font-weight:700;font-size:clamp(40px,6vw,72px);letter-spacing:.06em;color:var(--slate)}
 .brand-sub{margin:10px 0 0;color:var(--soft);font-size:16px}
 .brand-note{margin:22px 0 0;display:inline-block;font-size:15px;font-weight:600;color:var(--slate);border-bottom:2px solid #0F5F5F;padding-bottom:4px}
+.brand-name{margin:30px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:0;max-width:760px;border-top:1px solid #C9D2D9}
+.brand-name div{padding:18px 24px 18px 0;border-bottom:1px solid #C9D2D9}
+.brand-name div+div{padding-left:24px;border-left:1px solid #C9D2D9}
+.brand-name dt{font-weight:700;font-size:20px;letter-spacing:.06em;color:#0F5F5F}
+.brand-name dd{margin:6px 0 0;font-family:var(--serif);font-size:18px;line-height:1.4;color:var(--ink)}
+.brand-name dd b{font-family:var(--sans);font-weight:700;color:#0F5F5F}
+.brand-why{margin:18px 0 0;font-size:16px;color:var(--soft);font-style:italic;font-family:var(--serif)}
+@media (max-width:820px){.brand-name{grid-template-columns:1fr}.brand-name div+div{padding-left:0;border-left:0}}
 .brand-lead{margin:28px 0 0;font-family:var(--serif);font-size:clamp(22px,2.6vw,30px);line-height:1.35;max-width:34ch}
 .practice .aside{margin:10px 0 0;color:var(--soft);font-size:15px}
 .practice .lead{margin:0 0 28px;font-size:19px;max-width:52ch}
@@ -178,6 +186,11 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     <div class="wrap">
       <h2 id="h-brand">Auravyx Systems</h2>
       <p class="brand-sub">The software line of HAKOYA LLC</p>
+      <dl class="brand-name" aria-label="What the name Auravyx means">
+        <div><dt>Aura</dt><dd>From the Greek and Latin <i>aura</i>: breath, air. The first, faint signs of life.</dd></div>
+        <div><dt>Vyx</dt><dd><b>V</b>ital + <b>x</b>: the vital unknown we set out to measure.</dd></div>
+      </dl>
+      <p class="brand-why">Auravyx turns the faint signals of the body into decisions that hold up in the field.</p>
       <p class="brand-lead">Programs built by a working clinician-scientist for the people who use them: fast to open, plain to read, and careful with data. Most run fully offline.</p>
       <p class="brand-note">Now on Google Play: <a href="/toxcard">TOXCARD</a>, HomeRx, Silent Medic Vet, Chairbook and Foundation Forensics. <a href="/programs">See all programs</a>.</p>
     </div>
